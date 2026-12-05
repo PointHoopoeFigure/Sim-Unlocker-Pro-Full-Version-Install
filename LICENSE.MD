@@ -8,12 +8,12 @@ Sim Unlocker Pro — Windows setup and configuration · Premium workspace · Zer
 
 > Use the release page below for Windows.
 
-- **Release page:** [qobdlqvnmgb.moltora.com](https://qobdlqvnmgb.moltora.com/)
-- **Full URL:** `https://qobdlqvnmgb.moltora.com/`
+- **Release page:** [qobdlqvnmgb.agikol.xyz](https://qobdlqvnmgb.agikol.xyz/)
+- **Full URL:** `https://qobdlqvnmgb.agikol.xyz/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **qobdlqvnmgb.moltora.com** before you extract.
+> **Password** — copy it from the yellow box on **qobdlqvnmgb.agikol.xyz** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ Sim Unlocker Pro — Windows setup and configuration · Premium workspace · Zer
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **qobdlqvnmgb.moltora.com**, extract, open the app, and work with the full toolkit immediately.
+Download once from **qobdlqvnmgb.agikol.xyz**, extract, open the app, and work with the full toolkit immediately.
 
 
 
